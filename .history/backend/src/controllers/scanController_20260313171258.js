@@ -1,0 +1,5 @@
+const axios = requier("axios");
+
+exports.scanDomain = async (req, res){
+    
+}

@@ -1,0 +1,13 @@
+const axios = requier("axios");
+
+exports.scanDomain = async (req, res) => {
+    try{
+        const {domain} = req.body;
+        if(!domain){
+            return res.status(400).json({error:"Domain Required"});
+        }
+
+        const apiKey = "f696c4d6266eb6f05d9dcf20092f07f7700ccda0";
+        
+    }
+}

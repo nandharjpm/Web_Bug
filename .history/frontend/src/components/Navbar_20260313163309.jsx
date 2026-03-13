@@ -1,0 +1,12 @@
+export default function Navbar() {
+  return (
+    <nav className="navbar">
+      <h1 className="logo">WebBug</h1>
+
+      <div className="nav-links">
+        <a href="#features">Sign In</a>
+        <a href="#how">Sign Up</a>
+      </div>
+    </nav>
+  );
+}
